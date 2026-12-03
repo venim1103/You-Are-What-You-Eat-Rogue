@@ -2,6 +2,8 @@
 
 A classic, tactical terminal roguelike in the spirit of *NetHack*, built around a literal take on an old adage: **You are what you eat.**
 
+👉 **[Play directly in your browser](https://venim1103.github.io/You-Are-What-You-Eat-Rogue/)** (no installation required)
+
 ---
 
 ## 🍽️ The Core Concept
